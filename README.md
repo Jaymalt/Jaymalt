@@ -2,7 +2,7 @@
 
 I build small experiments in **scheduling, optimization and scientific computing** that you can check by hand or run in Python.
 
-### Can a faster schedule miss the deadline?
+### Can a shorter average wait cost you a deadline?
 
 Three lab tests share one instrument. The shortest test takes 10 minutes. The longest takes 30 and must be ready in half an hour. Which goes first?
 
