@@ -8,7 +8,7 @@ I build small experiments in **scheduling, optimization and scientific computing
 
 Three lab tests share one instrument. The shortest test takes 10 minutes. The longest takes 30 and must be ready in half an hour. Which goes first?
 
-**[Try the scheduling puzzle →](https://github.com/Jaymalt/photechne-public#one-instrument-three-tests)** · [Compare all six orders](https://github.com/Jaymalt/photechne-public/blob/main/orders.md)
+**[Play the two-minute challenge →](https://jaymalt.github.io/photechne-public/)** · [Compare all six orders](https://github.com/Jaymalt/photechne-public/blob/main/orders.md)
 
 ### What I’m building
 
