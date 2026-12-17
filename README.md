@@ -1,3 +1,5 @@
+[![PHOTECHNE · Decision intelligence, planning and scientific computing](brand/profile.jpg)](https://github.com/Jaymalt/photechne-public)
+
 # Jesse Maltbie · PHOTECHNE
 
 I build small experiments in **scheduling, optimization and scientific computing** that you can check by hand or run in Python.
@@ -9,6 +11,8 @@ Three lab tests share one instrument. The shortest test takes 10 minutes. The lo
 **[Try the scheduling puzzle →](https://github.com/Jaymalt/photechne-public#one-instrument-three-tests)** · [Compare all six orders](https://github.com/Jaymalt/photechne-public/blob/main/orders.md)
 
 ### What I’m building
+
+![LASER, Crucible and AUTOGLYPT](brand/family.svg)
 
 - **LASER** explores how to choose a plan when deadlines and capacity compete.
 - **Crucible** asks whether an independent check supports the result.
