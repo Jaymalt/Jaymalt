@@ -1,16 +1,17 @@
-## Hi there 👋
+# Jesse Maltbie · PHOTECHNE
 
-<!--
-**Jaymalt/Jaymalt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building **[PHOTECHNE](https://github.com/Jaymalt/photechne-public)** to help people test the answers they get from software.
 
-Here are some ideas to get you started:
+One question keeps coming up in my work on scheduling and scientific computing. **If a tool gives you a better plan, how can you tell what it sacrificed?**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Take a shared lab instrument. Running the shortest test first gets results back quickly on average. It can also make the only urgent test late.
+
+[Work through the three-test example →](https://github.com/Jaymalt/photechne-public#one-instrument-three-tests)
+
+### What I’m exploring
+
+- **LASER** — choosing a plan when time, capacity and deadlines compete.
+- **Crucible** — checking a result independently and identifying what the evidence leaves open.
+- **AUTOGLYPT** — making scientific models easier to explore by changing their assumptions.
+
+I’d like to hear from researchers, engineers and developers who have seen a sensible calculation lead to a bad decision. [Share a small, fictionalized example](https://github.com/Jaymalt/photechne-public/issues/new/choose) that someone else can check by hand.
